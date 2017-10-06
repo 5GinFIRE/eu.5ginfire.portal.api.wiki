@@ -1,5 +1,4 @@
 Welcome to the eu.5ginfire.portal.api wiki!
-Created from Swagger-OpenAPI for Java
 
 ## Documentation for API Endpoints
 
@@ -139,5 +138,4 @@ It's recommended to create an instance of `ApiClient` per thread in a multithrea
 
 ## Author
 
-
-
+Created from Swagger-OpenAPI for Java
